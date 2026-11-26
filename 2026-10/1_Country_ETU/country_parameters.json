@@ -222,9 +222,9 @@
       "La Prosperite": 0.0054693168090183195,
       "Le Maximum": 0.028841330165208023,
       "Matin Infos": 0.031022008064093814,
-      "Zoom Eco": 0.08886048726247871
+      "Zoom Eco": 0.08760781442573759
     },
-    "mu": 0.7487650539110684,
+    "mu": 0.74610546840651,
     "calibration_start_ym": "2015-01",
     "calibration_end_ym": "2025-12"
   },
@@ -427,10 +427,10 @@
     "sigma_i": {
       "7info": 0.004587184902608088,
       "AIP Agence Ivoirienne de Presse": 0.04276108295805914,
-      "Afrique-sur-7": 0.0019829061383736177,
-      "Connection Ivoirienne": 0.0076143501757815635
+      "Afrique-sur-7": 0.0019021777886607384,
+      "Connection Ivoirienne": 0.007611043772085208
     },
-    "mu": 0.8710898798918945,
+    "mu": 0.8688344997257557,
     "calibration_start_ym": "2015-01",
     "calibration_end_ym": "2025-12"
   },
@@ -601,22 +601,22 @@
   },
   "Morocco": {
     "keep_sites": [
-      "Agadir 24",
       "Alyaoum 24",
       "Fs News Media",
       "Infomdiaire",
       "Kech 24 (Marrakech)",
-      "Le 7 TV"
+      "La Nouvelle Tribune",
+      "Le Desk"
     ],
     "sigma_i": {
-      "Agadir 24": 0.0024818791637430176,
       "Alyaoum 24": 0.001101065353932034,
       "Fs News Media": 0.0037598202457021514,
       "Infomdiaire": 0.012200363118453666,
       "Kech 24 (Marrakech)": 0.0009094352051868969,
-      "Le 7 TV": 0.00038159642318320305
+      "La Nouvelle Tribune": 0.01874716128014503,
+      "Le Desk": 0.02904755172714384
     },
-    "mu": 0.7301299786318549,
+    "mu": 0.9491961789390442,
     "calibration_start_ym": "2015-01",
     "calibration_end_ym": "2025-12"
   },
@@ -675,22 +675,18 @@
     "keep_sites": [
       "Business Day",
       "Daily Times",
-      "Independent",
       "The Guardian",
       "The Punch",
-      "ThisDay",
-      "Vanguard"
+      "ThisDay"
     ],
     "sigma_i": {
-      "Business Day": 0.012485489449922397,
-      "Daily Times": 0.008451082111432676,
-      "Independent": 0.09861173791105673,
-      "The Guardian": 0.006358704900936876,
-      "The Punch": 0.11053416430238058,
-      "ThisDay": 0.03370056592550268,
-      "Vanguard": 0.008625923210067846
+      "Business Day": 0.004029429156701512,
+      "Daily Times": 0.001758347768065986,
+      "The Guardian": 0.002252678828972832,
+      "The Punch": 0.06830019808621231,
+      "ThisDay": 0.0022094239455122803
     },
-    "mu": 1.7878161909136658,
+    "mu": 1.3857637373699985,
     "calibration_start_ym": "2015-01",
     "calibration_end_ym": "2025-12"
   },
