@@ -1,0 +1,952 @@
+{
+  "Algeria": {
+    "keep_sites": [
+      "Algrie 360",
+      "El Watan",
+      "La Nouvelle Republique",
+      "La Patrie News",
+      "Le Matin dAlgrie"
+    ],
+    "sigma_i": {
+      "Algrie 360": 0.007779782637827354,
+      "El Watan": 0.14737958126463221,
+      "La Nouvelle Republique": 0.011968730301902177,
+      "La Patrie News": 0.027359918153323032,
+      "Le Matin dAlgrie": 0.13741239031481575
+    },
+    "mu": 1.2087621258579075,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Angola": {
+    "keep_sites": [
+      "Correio da Kianda",
+      "Maka Angola",
+      "Mercado",
+      "Portal de Angola",
+      "Rede Angola"
+    ],
+    "sigma_i": {
+      "Correio da Kianda": 0.0063134109510974085,
+      "Maka Angola": 0.05934918745587778,
+      "Mercado": 0.2311395774791024,
+      "Portal de Angola": 0.01535523751918941,
+      "Rede Angola": 0.0043385961895322945
+    },
+    "mu": 1.027934626974993,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Benin": {
+    "keep_sites": [
+      "L'Evnement Prcis",
+      "La Nouvelle Tribune",
+      "Le Bninois Libr",
+      "Le Matinal",
+      "Les 4 Vrits"
+    ],
+    "sigma_i": {
+      "L'Evnement Prcis": 0.021606610844436977,
+      "La Nouvelle Tribune": 0.004918613192097063,
+      "Le Bninois Libr": 0.008599530470247915,
+      "Le Matinal": 0.00654269172816898,
+      "Les 4 Vrits": 0.014442705502003515
+    },
+    "mu": 0.9322208528642104,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Botswana": {
+    "keep_sites": [
+      "Botswana Business News",
+      "Botswana Gazette",
+      "Sunday Standard",
+      "The Voice",
+      "WeekendPost"
+    ],
+    "sigma_i": {
+      "Botswana Business News": 0.13159863880490782,
+      "Botswana Gazette": 0.018946967681953576,
+      "Sunday Standard": 0.01992256834545402,
+      "The Voice": 0.008735871225748024,
+      "WeekendPost": 0.10220824180908672
+    },
+    "mu": 1.2056814407657548,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Burkina-Faso": {
+    "keep_sites": [
+      "Burkina24",
+      "Faso7",
+      "L'conomiste du Faso",
+      "NetAfrique",
+      "Wakat Sra"
+    ],
+    "sigma_i": {
+      "Burkina24": 0.007677528400837313,
+      "Faso7": 0.007638947061453925,
+      "L'conomiste du Faso": 0.04111650229272952,
+      "NetAfrique": 0.0889540888567562,
+      "Wakat Sra": 0.008712019423961997
+    },
+    "mu": 1.029932142018637,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Burundi": {
+    "keep_sites": [
+      "Burundi Eco",
+      "Burundi Times",
+      "Iwacu Burundi",
+      "Jimbere",
+      "Le Renouveau du Burundi"
+    ],
+    "sigma_i": {
+      "Burundi Eco": 0.0340792369555581,
+      "Burundi Times": 0.07209708263006369,
+      "Iwacu Burundi": 0.02615711871255986,
+      "Jimbere": 0.04784668037110542,
+      "Le Renouveau du Burundi": 0.006693272452834921
+    },
+    "mu": 0.7097734875820974,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Cameroon": {
+    "keep_sites": [
+      "237online",
+      "Actu Cameroun",
+      "Cameroon Concord News",
+      "Cameroon Intelligence Report",
+      "News du Cameroun"
+    ],
+    "sigma_i": {
+      "237online": 0.006837970860366023,
+      "Actu Cameroun": 0.0034576224186547316,
+      "Cameroon Concord News": 0.011910682377506147,
+      "Cameroon Intelligence Report": 0.013167274009739674,
+      "News du Cameroun": 0.022760092424112303
+    },
+    "mu": 1.298817863052099,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Cape Verde": {
+    "keep_sites": [
+      "A Nao",
+      "Balai CV",
+      "Mindel Insite",
+      "Noticias do Norte",
+      "Tiver"
+    ],
+    "sigma_i": {
+      "A Nao": 0.006140206392539087,
+      "Balai CV": 0.005275382797343976,
+      "Mindel Insite": 0.005922471335202674,
+      "Noticias do Norte": 0.007544079379377702,
+      "Tiver": 0.0038909200780969737
+    },
+    "mu": 1.04920495759106,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Central African Republic": {
+    "keep_sites": [
+      "Corbeau News Centrafrique",
+      "Journal de Bangui",
+      "Radio Ndeke Luka (News Section)"
+    ],
+    "sigma_i": {
+      "Corbeau News Centrafrique": 0.028020998357050755,
+      "Journal de Bangui": 0.024137588036919125,
+      "Radio Ndeke Luka (News Section)": 0.01402353318096683
+    },
+    "mu": 1.0066646841919118,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Chad": {
+    "keep_sites": [
+      "Journal du Tchad",
+      "Le Pays",
+      "Tchadinfos"
+    ],
+    "sigma_i": {
+      "Journal du Tchad": 0.010160509296829557,
+      "Le Pays": 0.01181208267499202,
+      "Tchadinfos": 0.002258426708113863
+    },
+    "mu": 0.8327059252719446,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Comoros": {
+    "keep_sites": [
+      "Comores Infos"
+    ],
+    "sigma_i": {
+      "Comores Infos": 0.006616776240930738
+    },
+    "mu": 0.8115347141249829,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Congo": {
+    "keep_sites": [
+      "Journal de Brazza",
+      "La Semaine Africaine"
+    ],
+    "sigma_i": {
+      "Journal de Brazza": 0.011410932274747343,
+      "La Semaine Africaine": 0.010683658538128304
+    },
+    "mu": 0.9346277901057031,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Congo DRC": {
+    "keep_sites": [
+      "Africa News RDC",
+      "Cap Sud",
+      "Congo Indpendant",
+      "Congo Profond",
+      "La Prosperite",
+      "Le Maximum",
+      "Matin Infos",
+      "Zoom Eco"
+    ],
+    "sigma_i": {
+      "Africa News RDC": 0.023967858377914285,
+      "Cap Sud": 0.037691925957503425,
+      "Congo Indpendant": 0.1165263221403644,
+      "Congo Profond": 0.00668311736282065,
+      "La Prosperite": 0.017205928541552597,
+      "Le Maximum": 0.028709521496749123,
+      "Matin Infos": 0.031022008064093814,
+      "Zoom Eco": 0.08886048726247871
+    },
+    "mu": 0.8155906879815843,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Djibouti": {
+    "keep_sites": [
+      "Djibouti Live",
+      "HCH24 Horn Africa",
+      "La Nation Djibouti"
+    ],
+    "sigma_i": {
+      "Djibouti Live": 0.07421236962955624,
+      "HCH24 Horn Africa": 0.1436018162407571,
+      "La Nation Djibouti": 0.01681633553788803
+    },
+    "mu": 1.016186187812619,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Egypt": {
+    "keep_sites": [
+      "360  Masr 360",
+      "Egypt Independent",
+      "Egyptian Gazette"
+    ],
+    "sigma_i": {
+      "360  Masr 360": 0.018558128435404123,
+      "Egypt Independent": 0.010129195988050978,
+      "Egyptian Gazette": 0.005541424732782888
+    },
+    "mu": 2.036218477777136,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Equatorial Guinea": {
+    "keep_sites": [
+      "AhoraEG",
+      "Real Equatorial Guinea"
+    ],
+    "sigma_i": {
+      "AhoraEG": 0.017113893432738357,
+      "Real Equatorial Guinea": 0.011755262761948425
+    },
+    "mu": 1.1402612693022707,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Eritrea": {
+    "keep_sites": [
+      "Awate",
+      "Eriteria Focus",
+      "Eritrea Live",
+      "Shabait"
+    ],
+    "sigma_i": {
+      "Awate": 0.06978574437516502,
+      "Eriteria Focus": 0.11502379167874188,
+      "Eritrea Live": 0.13766562374040767,
+      "Shabait": 0.012022744619605655
+    },
+    "mu": 0.5857970474690632,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Eswatini": {
+    "keep_sites": [
+      "Independent News (Eswatini)",
+      "Swazi Daily News",
+      "Times of Eswatini"
+    ],
+    "sigma_i": {
+      "Independent News (Eswatini)": 0.07265919345451721,
+      "Swazi Daily News": 0.026047837778700775,
+      "Times of Eswatini": 0.0155512829806263
+    },
+    "mu": 0.4799818095716927,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Ethiopia": {
+    "keep_sites": [
+      "Capital",
+      "Ethiopia Insight",
+      "Ethiopian Business Review",
+      "Ethiopian Monitor",
+      "New Business Ethiopia",
+      "The Reporter"
+    ],
+    "sigma_i": {
+      "Capital": 0.02748076701714342,
+      "Ethiopia Insight": 0.15959713820123714,
+      "Ethiopian Business Review": 0.12938349410987307,
+      "Ethiopian Monitor": 0.01936560762370215,
+      "New Business Ethiopia": 0.0920481120902772,
+      "The Reporter": 0.047167674044442956
+    },
+    "mu": 1.318771524345222,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Gabon": {
+    "keep_sites": [
+      "7joursinfo.com",
+      "AfricaPresse.com",
+      "Africtelegraph",
+      "Direct Infos Gabon",
+      "Gabon Media Time",
+      "Gabonactu.com"
+    ],
+    "sigma_i": {
+      "7joursinfo.com": 0.008121366690729761,
+      "AfricaPresse.com": 0.014849555959117588,
+      "Africtelegraph": 0.04863125294583287,
+      "Direct Infos Gabon": 0.017193471396786078,
+      "Gabon Media Time": 0.003965643154257738,
+      "Gabonactu.com": 0.0061256609737301865
+    },
+    "mu": 0.7309374327918837,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Gambia": {
+    "keep_sites": [
+      "Gambiana",
+      "Kerr Fatou",
+      "The Fatu Network",
+      "The Standard",
+      "Voice Out Digital"
+    ],
+    "sigma_i": {
+      "Gambiana": 0.009429933146139177,
+      "Kerr Fatou": 0.015364164709112013,
+      "The Fatu Network": 0.02750646060545321,
+      "The Standard": 0.011379955544452931,
+      "Voice Out Digital": 0.05945562567308158
+    },
+    "mu": 0.8931444308389311,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Ghana": {
+    "keep_sites": [
+      "Adom Online",
+      "Business and Financial Times",
+      "Ghana Business News",
+      "MyNewsGH",
+      "News Ghana",
+      "The Ghana Report"
+    ],
+    "sigma_i": {
+      "Adom Online": 0.0036932395859485007,
+      "Business and Financial Times": 0.05899963697867514,
+      "Ghana Business News": 0.010171827953968458,
+      "MyNewsGH": 0.0028160213001828843,
+      "News Ghana": 0.02485159168534627,
+      "The Ghana Report": 0.010902454145113373
+    },
+    "mu": 1.3477069068033545,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Guinea": {
+    "keep_sites": [
+      "Africaguinee",
+      "Guine Matin",
+      "Guine News",
+      "Mosaiqueguinee",
+      "VisionGuinee"
+    ],
+    "sigma_i": {
+      "Africaguinee": 0.006254217828892788,
+      "Guine Matin": 0.0053116116023273945,
+      "Guine News": 0.10818473216261212,
+      "Mosaiqueguinee": 0.005691424754170475,
+      "VisionGuinee": 0.004430093624878769
+    },
+    "mu": 1.3027619580693854,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Guinea-Bissau": {
+    "keep_sites": [
+      "Agencia de Noticias da Guine",
+      "O Democrata GB"
+    ],
+    "sigma_i": {
+      "Agencia de Noticias da Guine": 0.008159058601175783,
+      "O Democrata GB": 0.07899995334367757
+    },
+    "mu": 0.5399807782504746,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Ivory Coast": {
+    "keep_sites": [
+      "7info",
+      "AIP Agence Ivoirienne de Presse",
+      "Afrique-sur-7",
+      "Connection Ivoirienne"
+    ],
+    "sigma_i": {
+      "7info": 0.004600873795364088,
+      "AIP Agence Ivoirienne de Presse": 0.04276108295805914,
+      "Afrique-sur-7": 0.0019021777886607384,
+      "Connection Ivoirienne": 0.00929926852922653
+    },
+    "mu": 0.8739271868892716,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Kenya": {
+    "keep_sites": [
+      "Business Today",
+      "Capital News",
+      "Kenyans.co.ke",
+      "NTV Kenya",
+      "The Kenya Times"
+    ],
+    "sigma_i": {
+      "Business Today": 0.019779604800655222,
+      "Capital News": 0.007163351610960494,
+      "Kenyans.co.ke": 0.030709488799587032,
+      "NTV Kenya": 0.004985790376138302,
+      "The Kenya Times": 0.01044523702225854
+    },
+    "mu": 1.4490096149522727,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Lesotho": {
+    "keep_sites": [
+      "Lesotho News Agency (LENA)",
+      "Lesotho Times",
+      "Newsday",
+      "Public Eye",
+      "Sunday Express",
+      "The Reporter Lesotho"
+    ],
+    "sigma_i": {
+      "Lesotho News Agency (LENA)": 0.0027915789135462147,
+      "Lesotho Times": 0.03225331258119667,
+      "Newsday": 0.06918179427590587,
+      "Public Eye": 0.028864275513255065,
+      "Sunday Express": 0.022807868578028915,
+      "The Reporter Lesotho": 0.0266798349204935
+    },
+    "mu": 0.8207951995337689,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Liberia": {
+    "keep_sites": [
+      "FrontPage Africa",
+      "GNN Liberia",
+      "Hot Pepper Newspaper",
+      "New Republic Liberia",
+      "The New Dawn"
+    ],
+    "sigma_i": {
+      "FrontPage Africa": 0.010567516271523084,
+      "GNN Liberia": 0.013915528977802181,
+      "Hot Pepper Newspaper": 0.039743610809066555,
+      "New Republic Liberia": 0.013607030005463547,
+      "The New Dawn": 0.009273876154807853
+    },
+    "mu": 1.5600719001195895,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Libya": {
+    "keep_sites": [
+      "Akhbar Libya 24 (  24)",
+      "Ean Libya ( )",
+      "Libya Herald",
+      "Libya Review",
+      "Libyan Express"
+    ],
+    "sigma_i": {
+      "Akhbar Libya 24 (  24)": 0.002189843676316717,
+      "Ean Libya ( )": 0.0020321198297850716,
+      "Libya Herald": 0.021022590985025732,
+      "Libya Review": 0.02157359719208418,
+      "Libyan Express": 0.013649516997624216
+    },
+    "mu": 0.7264328420238643,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Madagascar": {
+    "keep_sites": [
+      "2424.mg",
+      "MATV",
+      "Madagascar-Tribune",
+      "Midi Madagasikara",
+      "NewsMada"
+    ],
+    "sigma_i": {
+      "2424.mg": 0.005075398287060206,
+      "MATV": 0.008055146184112577,
+      "Madagascar-Tribune": 0.274782369836366,
+      "Midi Madagasikara": 0.009834170746740102,
+      "NewsMada": 0.0015535882215470982
+    },
+    "mu": 1.0377237457033626,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Malawi": {
+    "keep_sites": [
+      "Face of Malawi",
+      "Malawi Nyasa Times",
+      "Malawi Voice",
+      "Malawi24",
+      "Maravi Post",
+      "The Nation"
+    ],
+    "sigma_i": {
+      "Face of Malawi": 0.0015239552430317304,
+      "Malawi Nyasa Times": 0.004573529043723667,
+      "Malawi Voice": 0.007479570620679213,
+      "Malawi24": 0.003793596581065419,
+      "Maravi Post": 0.004699084929386215,
+      "The Nation": 0.010846052019093102
+    },
+    "mu": 1.0355952465563159,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Mali": {
+    "keep_sites": [
+      "Bamada.net",
+      "Mali Actu",
+      "Sahelien.com"
+    ],
+    "sigma_i": {
+      "Bamada.net": 0.0038571337137580527,
+      "Mali Actu": 0.004763538461052571,
+      "Sahelien.com": 0.01951584627167524
+    },
+    "mu": 1.9754202327846657,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Mauritania": {
+    "keep_sites": [
+      "AMI Mauritanie",
+      "Alakhbar",
+      "Kassataya",
+      "Sahara Media"
+    ],
+    "sigma_i": {
+      "AMI Mauritanie": 0.002446626897169754,
+      "Alakhbar": 0.001500037039612783,
+      "Kassataya": 0.010139372150243457,
+      "Sahara Media": 0.0015655467055111503
+    },
+    "mu": 0.799147764924846,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Mauritius": {
+    "keep_sites": [
+      "5-Plus Dimanche",
+      "ION News",
+      "Mauritius Times"
+    ],
+    "sigma_i": {
+      "5-Plus Dimanche": 0.03762790893367777,
+      "ION News": 0.10073960015104565,
+      "Mauritius Times": 0.054236554655024576
+    },
+    "mu": 2.609628062938697,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Morocco": {
+    "keep_sites": [
+      "Alyaoum 24",
+      "Fs News Media",
+      "Infomdiaire",
+      "Kech 24 (Marrakech)",
+      "La Nouvelle Tribune",
+      "Le Desk"
+    ],
+    "sigma_i": {
+      "Alyaoum 24": 0.0011101111140927498,
+      "Fs News Media": 0.0037598202457021514,
+      "Infomdiaire": 0.012167727031259463,
+      "Kech 24 (Marrakech)": 0.0009094352051868969,
+      "La Nouvelle Tribune": 0.01874716128014503,
+      "Le Desk": 0.02904755172714384
+    },
+    "mu": 0.9524608710056608,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Mozambique": {
+    "keep_sites": [
+      "Carta de Moambique",
+      "Jornal Notcias",
+      "Moz24h",
+      "O Pais",
+      "Verdade"
+    ],
+    "sigma_i": {
+      "Carta de Moambique": 0.046668503187719174,
+      "Jornal Notcias": 0.0026394372631210134,
+      "Moz24h": 0.015288252333760338,
+      "O Pais": 0.0057587823506119185,
+      "Verdade": 0.006128223153967377
+    },
+    "mu": 0.8952648241174817,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Namibia": {
+    "keep_sites": [
+      "Namibia Economist",
+      "New Era",
+      "The Villager"
+    ],
+    "sigma_i": {
+      "Namibia Economist": 0.016221778020865597,
+      "New Era": 0.007080093895571945,
+      "The Villager": 0.025166492220766307
+    },
+    "mu": 1.6698469626587413,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Niger": {
+    "keep_sites": [
+      "Ar Info Agadez",
+      "Le Sahel",
+      "Niger Express",
+      "Niger Inter"
+    ],
+    "sigma_i": {
+      "Ar Info Agadez": 0.10981789360566477,
+      "Le Sahel": 0.010492256485070513,
+      "Niger Express": 0.04144982859946901,
+      "Niger Inter": 0.04961856915586365
+    },
+    "mu": 0.7304086935872033,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Nigeria": {
+    "keep_sites": [
+      "Business Day",
+      "Daily Times",
+      "The Guardian",
+      "The Punch",
+      "ThisDay"
+    ],
+    "sigma_i": {
+      "Business Day": 0.004029429156701512,
+      "Daily Times": 0.001758347768065986,
+      "The Guardian": 0.002252678828972832,
+      "The Punch": 0.06830019808621231,
+      "ThisDay": 0.0022094239455122803
+    },
+    "mu": 1.3857637373699985,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Rwanda": {
+    "keep_sites": [
+      "KT Press",
+      "Taarifa Rwanda"
+    ],
+    "sigma_i": {
+      "KT Press": 0.01572842972438323,
+      "Taarifa Rwanda": 0.018603336156410716
+    },
+    "mu": 0.8630970348760391,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Sao Tome and Principe": {
+    "keep_sites": [
+      "STP Digital",
+      "Sao Tome E Principe Press"
+    ],
+    "sigma_i": {
+      "STP Digital": 0.016395269970862526,
+      "Sao Tome E Principe Press": 0.011255008557696832
+    },
+    "mu": 0.3042047630319877,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Senegal": {
+    "keep_sites": [
+      "Le Quotidien",
+      "Rewmi",
+      "Sanslimitesn",
+      "SeneNews",
+      "Senegal7"
+    ],
+    "sigma_i": {
+      "Le Quotidien": 0.021087743465806778,
+      "Rewmi": 0.006911494319119947,
+      "Sanslimitesn": 0.0023379530974513034,
+      "SeneNews": 0.0023469674483875412,
+      "Senegal7": 0.002596672081429912
+    },
+    "mu": 1.06258092180158,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Seychelles": {
+    "keep_sites": [
+      "Seychelles Nation Archive",
+      "The Seychelles Times"
+    ],
+    "sigma_i": {
+      "Seychelles Nation Archive": 0.016385587414963102,
+      "The Seychelles Times": 0.007141215821476227
+    },
+    "mu": 1.0801848955685585,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Sierra Leone": {
+    "keep_sites": [
+      "AYV News",
+      "Calabash Newspaper",
+      "Cocorioko",
+      "Premier News",
+      "Sierraloaded"
+    ],
+    "sigma_i": {
+      "AYV News": 0.015977113970695487,
+      "Calabash Newspaper": 0.021059194404694042,
+      "Cocorioko": 0.05478713312308677,
+      "Premier News": 0.018820223046846066,
+      "Sierraloaded": 0.038367070800966
+    },
+    "mu": 0.9847436899967681,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Somalia": {
+    "keep_sites": [
+      "Caasimada Online",
+      "Horseed Media",
+      "Jowhar News",
+      "Shabelle Media Network",
+      "Somali Guardian"
+    ],
+    "sigma_i": {
+      "Caasimada Online": 0.001659229051277474,
+      "Horseed Media": 0.01300565471128126,
+      "Jowhar News": 0.02213533164791273,
+      "Shabelle Media Network": 0.0027674452188275944,
+      "Somali Guardian": 0.005940475494515119
+    },
+    "mu": 0.31172733849151546,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "South Africa": {
+    "keep_sites": [
+      "Mail & Guardian",
+      "SA People",
+      "SABC News (public broadcaster)",
+      "The Citizen",
+      "The South African"
+    ],
+    "sigma_i": {
+      "Mail & Guardian": 0.022593734710290102,
+      "SA People": 0.008860258876567724,
+      "SABC News (public broadcaster)": 0.017188996454226394,
+      "The Citizen": 0.013116050048017318,
+      "The South African": 0.011198547280770528
+    },
+    "mu": 1.2628275582956923,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "South Sudan": {
+    "keep_sites": [
+      "Eye Radio News",
+      "No. 1 Citizen Daily Newspaper",
+      "Radio Tamazuj",
+      "South Sudan News Agency",
+      "The City Review"
+    ],
+    "sigma_i": {
+      "Eye Radio News": 0.008936655694061468,
+      "No. 1 Citizen Daily Newspaper": 0.0126491852566729,
+      "Radio Tamazuj": 0.010028930093503363,
+      "South Sudan News Agency": 0.12144051432944264,
+      "The City Review": 0.011355264150026892
+    },
+    "mu": 0.6332632008407916,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Sudan": {
+    "keep_sites": [
+      "Al-Nilin",
+      "Al-Rukoba",
+      "Al-Taghyeer",
+      "Radio Dabanga",
+      "Sudanile"
+    ],
+    "sigma_i": {
+      "Al-Nilin": 0.001213243997517217,
+      "Al-Rukoba": 0.0023946738066673843,
+      "Al-Taghyeer": 0.0045811601891681784,
+      "Radio Dabanga": 0.02104963411483421,
+      "Sudanile": 0.007504102395899334
+    },
+    "mu": 0.8573860471027153,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Tanzania": {
+    "keep_sites": [
+      "Daily News",
+      "Habari Leo",
+      "Jamhuri"
+    ],
+    "sigma_i": {
+      "Daily News": 0.04922632606613618,
+      "Habari Leo": 0.003858334505742925,
+      "Jamhuri": 0.029255238848278343
+    },
+    "mu": 0.9814145253062165,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Togo": {
+    "keep_sites": [
+      "Journal du Togo",
+      "La Depeche",
+      "Togo Actualites"
+    ],
+    "sigma_i": {
+      "Journal du Togo": 0.008040043037167939,
+      "La Depeche": 0.04696732638779101,
+      "Togo Actualites": 0.009477360343893878
+    },
+    "mu": 0.9068405644354794,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Tunisia": {
+    "keep_sites": [
+      "African Manager",
+      "Essahafa",
+      "Kapitalis",
+      "Ralits",
+      "Webdo"
+    ],
+    "sigma_i": {
+      "African Manager": 0.0057715140048378724,
+      "Essahafa": 0.003929818501314605,
+      "Kapitalis": 0.007239621299573976,
+      "Ralits": 0.0058974659046681826,
+      "Webdo": 0.003832439847970509
+    },
+    "mu": 1.8184148693501,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Uganda": {
+    "keep_sites": [
+      "Chimp Reports",
+      "The Independent",
+      "The Insider",
+      "Tower Post",
+      "Trumpet News",
+      "Watchdog Uganda"
+    ],
+    "sigma_i": {
+      "Chimp Reports": 0.00853317600459613,
+      "The Independent": 0.017914086624308972,
+      "The Insider": 0.04989517326299787,
+      "Tower Post": 0.013545537392691579,
+      "Trumpet News": 0.016256877024082537,
+      "Watchdog Uganda": 0.011150827449786294
+    },
+    "mu": 1.0402632615332799,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Zambia": {
+    "keep_sites": [
+      "Lusaka Times"
+    ],
+    "sigma_i": {
+      "Lusaka Times": 0.014267330712870405
+    },
+    "mu": 1.1003242078241107,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  },
+  "Zimbabwe": {
+    "keep_sites": [
+      "New Zimbabwe",
+      "The Zimbabwean",
+      "ZBC News Online",
+      "ZimEye",
+      "ZimLive",
+      "ZwNews",
+      "iHarare"
+    ],
+    "sigma_i": {
+      "New Zimbabwe": 0.015397358587535026,
+      "The Zimbabwean": 0.02729923432848493,
+      "ZBC News Online": 0.006598046345080783,
+      "ZimEye": 0.006936429920552309,
+      "ZimLive": 0.024212234199464836,
+      "ZwNews": 0.007934159286211547,
+      "iHarare": 0.10843501745627586
+    },
+    "mu": 1.5340815152168013,
+    "calibration_start_ym": "2015-01",
+    "calibration_end_ym": "2025-12"
+  }
+}
